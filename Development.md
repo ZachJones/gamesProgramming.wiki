@@ -5,9 +5,11 @@ Welcome to the development diary for my games programming project. I will be spl
 
 ### The Idea  
 So far, I have a rather rough idea for my game, which will be refined as I progress and become more invested in the project. My basic ideas are:
+
 * Puzzle game
 * 2D
 * Player has to kill themselves and return to the last checkpoint, the body remains in the level
 * Puzzles (such as buttons that need to be weighed down), can be solved by using the previous dead body
+
 After writing that, I realise just how morbid my idea is... oh well.
 
