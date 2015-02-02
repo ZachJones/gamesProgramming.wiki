@@ -13,3 +13,6 @@ So far, I have a rather rough idea for my game, which will be refined as I progr
 
 After writing that, I realise just how morbid my idea is... oh well.
 
+### After talking to John...
+I have now decided that I will use SDL and OpenGL for this project, and need to evaluate whether to use PhysX or Bullet for handling the rigid bodies and collisions. 
+
