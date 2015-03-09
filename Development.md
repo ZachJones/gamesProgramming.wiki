@@ -16,3 +16,13 @@ After writing that, I realise just how morbid my idea is... oh well.
 ### After talking to John...
 I have now decided that I will use SDL and OpenGL for this project, and need to evaluate whether to use PhysX or Bullet for handling the rigid bodies and collisions. 
 
+
+## 16/02/2015
+
+There has been little progress so far as I have been focused on setting up the OpenGL project and implementing mouse camera movement. I have had problems getting the camera to move fully in 360 degrees, and will have to calculate the view using SOHCAHTOA.
+
+
+## 09/03/2015   
+
+I have now implemented mouse camera control, although the mouse does not lock to the centre of the screen. The initial room has also been setup, and now only requires the puzzle elements. My next focus should be to load an .obj file for the player model.
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=vFJT5aqZ8QY&feature=youtu.be
