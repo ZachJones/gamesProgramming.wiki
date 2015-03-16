@@ -26,3 +26,8 @@ There has been little progress so far as I have been focused on setting up the O
 
 I have now implemented mouse camera control, although the mouse does not lock to the centre of the screen. The initial room has also been setup, and now only requires the puzzle elements. My next focus should be to load an .obj file for the player model.
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=vFJT5aqZ8QY&feature=youtu.be
+
+
+## 16/03/2015
+
+My project files have now been pushed to GitHub so that my changes can be versioned and pulled should I mess up my scene at any stage. Loading an .obj file is proving to be quite difficult, but I will talk to my peers and demonstrators in order to find a solution to my problems. Finally, I have written up a Top-Down design for my project, which will hopefully structure my work process.
