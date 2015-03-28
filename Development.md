@@ -31,3 +31,8 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 ## 16/03/2015
 
 My project files have now been pushed to GitHub so that my changes can be versioned and pulled should I mess up my scene at any stage. Loading an .obj file is proving to be quite difficult, but I will talk to my peers and demonstrators in order to find a solution to my problems. Finally, I have written up a Top-Down design for my project, which will hopefully structure my work process.
+
+## 23/03/2015
+
+After editing a model loader class that was given to me by a peer, I have managed to load in an .obj file for the player character. I have attempted to attach the player model movement and rotation to the camera's however, this feature will require more work to implement correctly.
+The program at its current stage can be viewed at: 
