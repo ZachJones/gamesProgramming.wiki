@@ -35,4 +35,4 @@ My project files have now been pushed to GitHub so that my changes can be versio
 ## 23/03/2015
 
 After editing a model loader class that was given to me by a peer, I have managed to load in an .obj file for the player character. I have attempted to attach the player model movement and rotation to the camera's however, this feature will require more work to implement correctly.
-The program at its current stage can be viewed at: 
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=F0nJgbsG7-o
