@@ -34,5 +34,10 @@ My project files have now been pushed to GitHub so that my changes can be versio
 
 ## 23/03/2015
 
-After editing a model loader class that was given to me by a peer, I have managed to load in an .obj file for the player character. I have attempted to attach the player model movement and rotation to the camera's however, this feature will require more work to implement correctly.
+After editing a model loader class that was given to me by a peer (due to an error with my own), I have managed to load in an .obj file for the player character. I have attempted to attach the player model movement and rotation to the camera's however, this feature will require more work to implement correctly.
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=F0nJgbsG7-o
+
+## 30/03/2015
+
+In order to better understand how the character should move, and test my logic, the camera has been locked behind the player instead of rotating with the model. The player rotation has now been fixed, although it is occasionally lags, especially when rotated during translation. I discovered that the main error with the rotation, as seen in the last development post, was that the model's centre is not at the origin, and so a translation to the point (-0.6, 0.5, 1.36) before rotating has fixed this issue.
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=8HXt7-kJoHE&
