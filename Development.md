@@ -41,3 +41,8 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 
 In order to better understand how the character should move, and test my logic, the camera has been locked behind the player instead of rotating with the model. The player rotation has now been fixed, although it is occasionally lags, especially when rotated during translation. I discovered that the main error with the rotation, as seen in the last development post, was that the model's centre is not at the origin, and so a translation to the point (-0.6, 0.5, 1.36) before rotating has fixed this issue. I now need to program the character movement so that the player's controls are oriented to the model rotation (i.e. "W" is always forward)
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=8HXt7-kJoHE&
+
+## 06/03/2015
+
+Due to problems coding the physx portions of my game and the short amount of time left until the deadline, I have decided to alter my design. The Physx library is still integrated, so I have the possibility of using it if I have time, but it's more important to complete other features.
+The new game idea involves an enemy object attempting to catch the player (with programmed AI) and the player's main objective is to keep away from the enemy.
