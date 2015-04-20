@@ -25,8 +25,8 @@ There has been little progress so far as I have been focused on setting up the O
 ## 09/03/2015   
 
 I have now implemented mouse camera control, although the mouse does not lock to the centre of the screen. The initial room has also been setup, and now only requires the puzzle elements. My next focus should be to load an .obj file for the player model.
-The program at its current stage can be viewed at: https://www.youtube.com/watch?v=vFJT5aqZ8QY&feature=youtu.be
 
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=vFJT5aqZ8QY&feature=youtu.be
 
 ## 16/03/2015
 
