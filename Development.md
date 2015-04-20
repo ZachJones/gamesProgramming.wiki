@@ -44,5 +44,5 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 
 ## 06/03/2015
 
-Due to problems coding the physx portions of my game and the short amount of time left until the deadline, I have decided to alter my design. The Physx library is still integrated, so I have the possibility of using it if I have time, but it's more important to complete other features.
+Due to problems coding the Physx portions of my game and the short amount of time left until the deadline, I have decided to alter my design. The Physx library is still integrated, so I have the possibility of using it if I have time, but it's more important to complete other features.
 The new game idea involves an enemy object attempting to catch the player (with programmed AI) and the player's main objective is to keep away from the enemy.
