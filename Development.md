@@ -35,18 +35,22 @@ My project files have now been pushed to GitHub so that my changes can be versio
 ## 23/03/2015
 
 After editing a model loader class that was given to me by a peer (due to an error with my own), I have managed to load in an .obj file for the player character. I have attempted to attach the player model movement and rotation to the camera's however, this feature will require more work to implement correctly.
+
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=F0nJgbsG7-o
 
 ## 30/03/2015
 
 In order to better understand how the character should move, and test my logic, the camera has been locked behind the player instead of rotating with the model. The player rotation has now been fixed, although it is occasionally lags, especially when rotated during translation. I discovered that the main error with the rotation, as seen in the last development post, was that the model's centre is not at the origin, and so a translation to the point (-0.6, 0.5, 1.36) before rotating has fixed this issue. I now need to program the character movement so that the player's controls are oriented to the model rotation (i.e. "W" is always forward)
+
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=8HXt7-kJoHE&
 
 ## 06/03/2015
 
 The player oriented movement now works to a sufficient standard, and I currently think that the diagonal movement adds to the dynamics of the game somewhat.
 In order to work this out, I spent a lot of time doing maths, and dry running the code. 
+
 My working out can be viewed here: 
+
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r47-wkJYfo0
 
 ## 13/03/2015
