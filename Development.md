@@ -44,5 +44,12 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 
 ## 06/03/2015
 
+The player oriented movement now works to a sufficient standard, and I currently think that the diagonal movement adds to the dynamics of the game somewhat.
+In order to work this out, I spent a lot of time doing maths, and dry running the code. 
+My working out can be viewed here: 
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r47-wkJYfo0
+
+## 13/03/2015
+
 Due to problems coding the Physx portions of my game and the short amount of time left until the deadline, I have decided to alter my design. The Physx library is still integrated, so I have the possibility of using it if I have time, but it's more important to complete other features.
 The new game idea involves an enemy object attempting to catch the player (with programmed AI) and the player's main objective is to keep away from the enemy.
