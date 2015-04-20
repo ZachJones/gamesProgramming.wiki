@@ -39,5 +39,5 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 
 ## 30/03/2015
 
-In order to better understand how the character should move, and test my logic, the camera has been locked behind the player instead of rotating with the model. The player rotation has now been fixed, although it is occasionally lags, especially when rotated during translation. I discovered that the main error with the rotation, as seen in the last development post, was that the model's centre is not at the origin, and so a translation to the point (-0.6, 0.5, 1.36) before rotating has fixed this issue.
+In order to better understand how the character should move, and test my logic, the camera has been locked behind the player instead of rotating with the model. The player rotation has now been fixed, although it is occasionally lags, especially when rotated during translation. I discovered that the main error with the rotation, as seen in the last development post, was that the model's centre is not at the origin, and so a translation to the point (-0.6, 0.5, 1.36) before rotating has fixed this issue. I now need to program the character movement so that the player's controls are oriented to the model rotation (i.e. "W" is always forward)
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=8HXt7-kJoHE&
