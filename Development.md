@@ -64,14 +64,20 @@ Now I have a solid grounding of my objectives I have added quite a few features 
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=g3V6zqMKQIU
 
-## 20/04/2015
+## 18/04/2015
 
 The change in idea has greatly increased my focus, as this new game aims to demonstrate many different technical features instead of incredibly in-depth physics, which absorbed much of my time and efforts with little outcome. I have now added textures to each object (excluding the player, as I liked the aesthetic it had), however they are mapped slightly wrong and could do with refining. Another feature that has been added is a backing track is played upon the application opening, which makes the game seem a lot more hectic. I have also programmed some basic collision detection for the player and the death cube, although this is only shown on the console currently.
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=kLj0VT5j01o
 
-## 21/04/2015
+## 19/04/2015
 
 New additions to the game includes a menu screen that loads on program start-up; a game timer; and a sound effect that plays when the player is hit by the death cube.
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=Y7wIDOiCn08
+
+## 21/04/2015
+
+At this point, the game now has a game over screen and lose state, along with an animated health bar that scales depending on the player health. I have also added a loading screen between the main menu and game, that can be used to aid level loading.
+
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=5m7tCF_5O8M
