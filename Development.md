@@ -44,7 +44,7 @@ In order to better understand how the character should move, and test my logic, 
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=8HXt7-kJoHE&
 
-## 06/03/2015
+## 06/04/2015
 
 The player oriented movement now works to a sufficient standard, and I currently think that the diagonal movement adds to the dynamics of the game somewhat.
 In order to work this out, I spent a lot of time doing maths, and dry running the code. 
@@ -53,7 +53,19 @@ My working out can be viewed here:
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r47-wkJYfo0
 
-## 13/03/2015
+## 13/04/2015
 
 Due to problems coding the Physx portions of my game and the short amount of time left until the deadline, I have decided to alter my design. The Physx library is still integrated, so I have the possibility of using it if I have time, but it's more important to complete other features.
 The new game idea involves an enemy object attempting to catch the player (with programmed AI) and the player's main objective is to keep away from the enemy.
+
+## 17/04/2015
+
+Now I have a solid grounding of my objectives I have added quite a few features since the last entry. Firstly, an enemy "death cube" model has been added to the scene, which has basic AI to track the player's position and move towards them. Also, a HUD element has been added to the game, presenting a health bar at the top of the screen that moves with the camera. Finally, the game window can be full screened, although that implementation does not work well without stretching the view, and will need refining.
+
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=g3V6zqMKQIU
+
+## 21/04/2015
+
+The change in idea has greatly increased my focus, as this new game aims to demonstrate many different technical features instead of incredibly in-depth physics, which absorbed much of my time and efforts with little outcome. I have now added textures to each object (excluding the player, as I liked the aesthetic it had), however they are mapped slightly wrong and could do with refining. Another feature that has been added is a backing track is played upon the application opening, which makes the game seem a lot more hectic. I have also programmed some basic collision detection for the player and the death cube, although this is only shown on the console currently.
+
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=kLj0VT5j01o
