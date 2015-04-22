@@ -81,3 +81,9 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 At this point, the game now has a game over screen and lose state, along with an animated health bar that scales depending on the player health. I have also added a loading screen between the main menu and game, that can be used to aid level loading.
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=5m7tCF_5O8M
+
+## 22/04/2015
+
+The score is now printed to the game over screen, so that the player has an objective and feels accomplishment (therefore it fits the definition of a game... John). I have now also added an option to play the game in multiplayer mode, with the other player controlling the death cube; I feel that this adds a different difficulty level to the game, as a human enemy can anticipate moves better than the current AI.
+
+The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r0v4tMwOhVA
