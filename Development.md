@@ -46,10 +46,7 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 
 ## 06/04/2015
 
-The player oriented movement now works to a sufficient standard, and I currently think that the diagonal movement adds to the dynamics of the game somewhat.
-In order to work this out, I spent a lot of time doing maths, and dry running the code. 
-
-My working out can be viewed here: 
+The player oriented movement now works to a sufficient standard, and I currently think that the diagonal movement adds to the dynamics of the game somewhat. In order to work this out, I spent a lot of time doing maths, and dry running the code. The Physx library has also been integrated into my project.
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r47-wkJYfo0
 
@@ -87,3 +84,40 @@ The program at its current stage can be viewed at: https://www.youtube.com/watch
 The score is now printed to the game over screen, so that the player has an objective and feels accomplishment (therefore it fits the definition of a game... John). I have now also added an option to play the game in multiplayer mode, with the other player controlling the death cube; I feel that this adds a different difficulty level to the game, as a human enemy can anticipate moves better than the current AI.
 
 The program at its current stage can be viewed at: https://www.youtube.com/watch?v=r0v4tMwOhVA
+
+## 23/04/2015
+
+### Deadline Day!
+
+The time is upon us, and I feel rather happy with what's been achieved after my disastrous problems with Physx. The final few days were a massive crunch of work, but it was all worth it in the end, as I feel much more fluent with OpenGL, and a better programmer overall. 
+
+"The Cube of Death" is a game with a simple concept: Cat and Mouse. Whether played against the AI, or against another player, the game feels well balanced and seems to provide a steady learning curve. My aim was to make a complete game with small scope (given the problems faced early on with a large-scoped idea), that could be played many times over, and I feel that what I have produced has reached my personal aims, as players will hopefully come back again and again in order to get a higher score.
+
+My final list of features:
+
+• 3D graphics (with textures and animations)
+• 2D graphics (with textures and animations)
+• HUD (health bar)
+• GUI (score)
+• Menu
+• Instructions
+• Loading screen
+• Game over screen
+• Multiple levels
+• Local multiplayer
+• Multi-directional player movement
+• Enemy AI
+• Collision detection
+• Game logic (Score points within points cube)
+• Power-ups (In multiplayer level)
+• Sound track
+• Sound effects
+• Resizeable window
+• Timer
+
+Programming language: C++
+Programming Environment: Microsoft Visual Studio Express 2013
+Platform: Windows
+Toolkits: OpenGL, SDL2, SDL2_Mixer, GLEW, Physx, Freetype, GLM
+
+The final submission video can be viewed here: https://www.youtube.com/watch?v=y8o8gf_O4dU
