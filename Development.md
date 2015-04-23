@@ -96,23 +96,41 @@ The time is upon us, and I feel rather happy with what's been achieved after my 
 My final list of features:
 
 • 3D graphics (with textures and animations)
+
 • 2D graphics (with textures and animations)
+
 • HUD (health bar)
+
 • GUI (score)
+
 • Menu
+
 • Instructions
+
 • Loading screen
+
 • Game over screen
+
 • Multiple levels
+
 • Local multiplayer
+
 • Multi-directional player movement
+
 • Enemy AI
+
 • Collision detection
+
 • Game logic (Score points within points cube)
+
 • Power-ups (In multiplayer level)
+
 • Sound track
+
 • Sound effects
+
 • Resizeable window
+
 • Timer
 
 Programming language: C++
